@@ -16,6 +16,8 @@ backend/.env.*
 
 # Build outputs
 frontend/dist/
+frontend/playwright-report/
+frontend/test-results/
 dist/
 build/
 
